@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delion Shots</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Delion Shots</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#gallery">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section id="home" class="hero">
+        <p>Photography • Creativity • Expression</p>
+
+        <h2>
+          Every Frame<br />
+          Tells a Story.
+        </h2>
+
+        <p>Capturing beauty, personality and unforgettable moments.</p>
+
+        <a href="#gallery">Explore The Collection ↓</a>
+      </section>
+      <section id="gallery" class="gallery">
+        <div class="gallery-container">
+          <figure>
+            <img src="images/image_a.jpg" alt="" width="300" height="200" />
+          </figure>
+          <figure>
+            <img src="images/image_b.jpg" alt="" width="300" height="200" />
+          </figure>
+          <figure>
+            <img src="images/image_c.jpg" alt="" width="300" height="200" />
+          </figure>
+          <figure>
+            <img src="images/image_d.jpg" alt="" width="300" height="200" />
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <span class="close-lightbox" id="closeLightbox">&times;</span>
+      <button class="lightbox-nav prev" id="prevImage">&#10094;</button>
+      <img src="" alt="Enlarged photograph" id="lightboxImage" />
+      <button class="lightbox-nav next" id="nextImage">&#10095;</button>
+      <p class="image-counter" id="imageCounter">1 / 4</p>
+    </div>
+    <footer>
+      <p>&copy 2026 All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
